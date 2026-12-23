@@ -1,0 +1,32 @@
+{
+  "name": "介護福祉士 単語帳",
+  "short_name": "介護単語帳",
+  "description": "介護福祉士国家試験の用語500語（ふりがな・インドネシア語・ミャンマー語・日本語音声つき）フラッシュカード＆五択クイズPWA。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffc933",
+  "theme_color": "#ffc933",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
