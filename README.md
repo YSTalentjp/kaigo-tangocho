@@ -30,4 +30,4 @@ python scripts/generate_audio.py
 ## デプロイ
 
 `main` ブランチ（ルート `/`・`.nojekyll`）から **GitHub Pages** へ自動公開されます。
-- **公開URL**: `https://rizusensei.github.io/kaigo-tangocho/`
+- **公開URL**: `https://ystalentjp.github.io/kaigo-tangocho/`
